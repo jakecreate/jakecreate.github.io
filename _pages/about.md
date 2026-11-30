@@ -3,22 +3,20 @@ permalink: /
 title: "About Me 🧍🏻‍♂️"
 author_profile: true
 redirect_from: 
-  - /about/
-  - /about.html
+- /about/
+- /about.html
 ---
 
-I'm a first year CS Master's student at UC San Diego. My current goals are to 
+I'm a first-year CS Master's student at UC San Diego. My current goals are to 
 - understand modern AI from first principles.
 - apply mathematical intuition to real-world problems.
 
-Whether it's through research or engineering, I plan to pursue a career that fulfills my intellectual curiosity and my desire to do impactful work.
+Whether it's through research or engineering, I plan to pursue a career that fulfills my intellectual curiosity and my desire to do impactful work!
 
-In my free time, I love going on walks, reading books on human psychology, playing chess, and recreational coding in vim, all of which keep my brain wrinkled 🧠.
+In my free time, I love going on walks, reading books on human psychology, playing chess, and recreational coding in Vim. 🧠
 
 ## Background
-I received my B.S. in Data Science from UC Riverside in 2026. As an undergraduate research assistant in Prof. Karamouzas’s Motion Planning Lab, I trained an MLP autoencoder on NBA player trajectories to explore their latent structure. The clusters it revealed motivated a PhD student in the lab to pursue latent-space clustering in her research.
-
-Currently, I am solidifying my understanding of dimensionality reduction, manifold learning, and representation learning through UC San Diego's course on Unsupervised Learning (CSE-251U). A project I am also currently working on involves building a Hidden Markov Model (HMM) to infer the sequential states of focus in university students from the Dartmouth StudentLife dataset.
+I received my B.S. in Data Science from UC Riverside in 2026. As an undergraduate research assistant in Prof. Karamouzas’s Motion Planning Lab, I trained an MLP autoencoder on NBA player trajectories to explore their latent structure—revealing movement clusters that motivated a PhD student in the lab to pursue latent-space clustering in her research. I am now continuing my graduate studies in Computer Science at UC San Diego, building on that experience through graduate coursework in unsupervised learning and probabilistic modeling.
 
 ## 💼 Experience
 
@@ -30,7 +28,7 @@ Currently, I am solidifying my understanding of dimensionality reduction, manifo
     <td width="72%">
       <h3>Data Science Challenge (DSC) Intern</h3>
       <h4>Lawrence Livermore National Laboratory &nbsp;|&nbsp; July 2026</h4>
-      <p>During an intensive challenge in Livermore, I collaborated in a team of three to automate the structural analysis of additively manufactured lattice geometries (such as octet-truss structures). Working with 3D CT scan data from the Additive Manufacturing Laboratory (AML), I designed the multi-agent architecture for <b>LitBloomer</b>—an autonomous pipeline built with Codex CLI and FastMCP servers that retrieves relevant scientific literature and translates exploratory data analysis (EDA) methodologies into guided code execution for 3D skeletonization and strut diameter profiling. We concluded the program by presenting and defending our validation results to LLNL staff scientists across the computing and materials divisions.</p>
+      <p>During an intensive challenge in Livermore, I collaborated in a team of three to automate the structural analysis of additively manufactured lattice geometries (such as octet-truss structures). Working with 3D CT scan data from the Additive Manufacturing Laboratory (AML), I designed the multi-agent architecture for <b>LitBloomer</b>—an autonomous pipeline built with Codex CLI and FastMCP servers that retrieves relevant scientific literature and translates exploratory data analysis (EDA) methodologies into guided code execution. We concluded the program by presenting our diagnostic findings to cross-functional staff across LLNL's computing and scientific divisions, translating multi-agent workflow behavior into clear takeaways for non-computing audiences.</p>
       <p><b>Tools & Tech:</b> <i>Python, Codex CLI, FastMCP</i></p>
     </td>
   </tr>
@@ -44,7 +42,7 @@ Currently, I am solidifying my understanding of dimensionality reduction, manifo
     <td width="72%">
       <h3>Research Assistant, Data Science</h3>
       <h4>Motion Planning Lab @ UC Riverside &nbsp;|&nbsp; June 2025 – October 2025</h4>
-      <p>Under the mentorship of Prof. Ioannis Karamouzas, I explored representation learning for multi-agent motion. I built a custom PyTorch autoencoder to perform non-linear dimensionality reduction on spatiotemporal sequence data from normalized NBA player trajectories. By projecting these sequences into the latent space, I discovered clusters of distinct movement patterns, directly motivating a PhD student in the lab to pursue latent-space clustering for her research.</p>
+      <p>Under the mentorship of Prof. Ioannis Karamouzas, I explored representation learning for multi-agent motion. I built a custom PyTorch autoencoder to perform non-linear dimensionality reduction on spatiotemporal sequence data from normalized NBA player trajectories. By projecting these sequences into the latent space, I revealed clusters of distinct movement patterns, directly motivating a PhD student in the lab to pursue latent-space clustering for her research.</p>
       <p><b>Tools & Tech:</b> <i>PyTorch, Python, Autoencoders, Pandas, NumPy, Matplotlib</i></p>
     </td>
   </tr>
@@ -62,8 +60,8 @@ Currently, I am solidifying my understanding of dimensionality reduction, manifo
     </td>
     <td width="65%">
       <h3><a href="https://github.com/jakecreate/proactive-edge-attendance-tracker">Proactive Edge Attendance Tracker (PAT)</a></h3>
-      <p>An edge facial recognition pipeline deployed on a Raspberry Pi that automates classroom and workplace attendance while preserving user privacy and reducing network latency. The pipeline chains SCRFD detection and MobileFaceNet to project normalized image tensors into 256-D embeddings, classifying faces via KNN and weighted-average cosine similarity. To resolve early embedding collapse (false-positive cosine similarities above 0.9), I expanded bounding-box margins and calibrated facial landmark alignment using OpenCV to eliminate black-edge padding artifacts.</p>
-      <p><b>Tech Stack:</b> <i>Python, PyTorch, OpenCV, Docker, Raspberry Pi, MobileFaceNet</i></p>
+      <p>PAT is an edge facial recognition pipeline deployed on a Raspberry Pi that automates classroom and workplace attendance while preserving user privacy and reducing network latency. The pipeline chains SCRFD detection and MobileFaceNet to project normalized image tensors into 256-D embeddings, classifying faces via KNN and weighted-average cosine similarity.</p>
+      <p><b>Stack:</b> <i>Python, PyTorch, OpenCV, Docker, Raspberry Pi, MobileFaceNet</i></p>
     </td>
   </tr>
 
@@ -76,8 +74,8 @@ Currently, I am solidifying my understanding of dimensionality reduction, manifo
     </td>
     <td width="65%">
       <h3><a href="https://github.com/jakecreate/machine-learning-from-scratch">Foundational Machine Learning From Scratch</a></h3>
-      <p>A first-principles implementation of object-oriented Perceptron, Linear Regression, and L2-regularized Logistic Regression models built without high-level ML frameworks. Includes batch gradient descent with convergence tolerance thresholds, L2 gradient-norm tracking, divergence safeguards, and custom utilities for Z-score standardization and polynomial feature expansion (up to degree 5) to resolve unscaled gradient explosion and visualize decision boundaries.</p>
-      <p><b>Tech Stack:</b> <i>Python, NumPy, Matplotlib, Optimization, Linear Algebra</i></p>
+      <p>This repository consists of my first-principles implementation of object-oriented Perceptron, Linear Regression, and L2-regularized Logistic Regression models built without high-level ML frameworks. It also includes batch gradient descent with convergence tolerance thresholds, L2 gradient-norm tracking, divergence safeguards, and custom utilities for Z-score standardization and polynomial feature expansion. The accompanying notebooks document core machine learning derivations and intuition.</p>
+      <p><b>Stack:</b> <i>Python, NumPy, Matplotlib, Optimization, Linear Algebra</i></p>
     </td>
   </tr>
 
@@ -90,8 +88,8 @@ Currently, I am solidifying my understanding of dimensionality reduction, manifo
     </td>
     <td width="65%">
       <h3><a href="https://github.com/jakecreate/youtube_data_analysis">YouTube Data Analysis: Outdoor Boys</a></h3>
-      <p>An exploratory data analysis (EDA) project examining view counts, video length, anomalies, and upload patterns across the Outdoor Boys YouTube channel. Built as a foundational exploration into automated data extraction, cleaning, and statistical visualization.</p>
-      <p><b>Tech Stack:</b> <i>Python, Pandas, Matplotlib, Exploratory Data Analysis</i></p>
+      <p>An exploratory data analysis (EDA) project examining view counts, video length, anomalies, and upload patterns across the Outdoor Boys YouTube channel, built as a foundational exploration into automated data extraction, cleaning, and statistical visualization.</p>
+      <p><b>Stack:</b> <i>Python, Pandas, Matplotlib, Exploratory Data Analysis</i></p>
     </td>
   </tr>
 </table>
