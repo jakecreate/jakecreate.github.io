@@ -74,7 +74,7 @@ I received my B.S. in Data Science from UC Riverside in 2026. As an undergraduat
     </td>
     <td width="65%">
       <h3><a href="https://github.com/jakecreate/machine-learning-from-scratch">Foundational Machine Learning From Scratch</a></h3>
-      <p>This repository consists of my first-principles implementation of object-oriented Perceptron, Linear Regression, and L2-regularized Logistic Regression models built without high-level ML frameworks. It also includes batch gradient descent with convergence tolerance thresholds, L2 gradient-norm tracking, divergence safeguards, and custom utilities for Z-score standardization and polynomial feature expansion. The accompanying notebooks document core machine learning derivations and intuition.</p>
+      <p>This repository consists of my first-principles implementation of the Perceptron, Linear Regression, and L2-regularized Logistic Regression model built without high-level ML frameworks. It also includes batch gradient descent with convergence tolerance thresholds, L2 gradient-norm tracking, divergence safeguards, and custom utilities for Z-score standardization and polynomial feature expansion. The accompanying notebooks document my explanation of core machine learning topics.</p>
       <p><b>Stack:</b> <i>Python, NumPy, Matplotlib, Optimization, Linear Algebra</i></p>
     </td>
   </tr>
